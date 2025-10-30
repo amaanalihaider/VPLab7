@@ -1,0 +1,4 @@
+C:\Users\Syed Amaan Ali\Desktop\VisualProgrammingLab7\obj\Debug\net6.0-windows\MenuLabProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Syed Amaan Ali\Desktop\VisualProgrammingLab7\obj\Debug\net6.0-windows\MenuLabProject.AssemblyInfoInputs.cache
+C:\Users\Syed Amaan Ali\Desktop\VisualProgrammingLab7\obj\Debug\net6.0-windows\MenuLabProject.AssemblyInfo.cs
+C:\Users\Syed Amaan Ali\Desktop\VisualProgrammingLab7\obj\Debug\net6.0-windows\MenuLabProject.csproj.CoreCompileInputs.cache
